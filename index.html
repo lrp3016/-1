@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>南昌大学招生网 — 首页</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .quick-links { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+    .quick-card { background: #fff; border-radius: 16px; padding: 32px 24px; text-align: center; box-shadow: 0 4px 20px rgba(0,48,135,0.1); border: 1px solid #e0e0e0; transition: 0.3s; cursor: pointer; }
+    .quick-card:hover { transform: translateY(-6px); box-shadow: 0 8px 32px rgba(0,48,135,0.18); border-color: #C8A95A; }
+    .quick-card-icon { font-size: 2.8rem; margin-bottom: 16px; }
+    .quick-card h3 { font-size: 1.1rem; font-weight: 700; color: #003087; margin-bottom: 10px; }
+    .quick-card p { font-size: 0.875rem; color: #666; line-height: 1.6; margin-bottom: 16px; }
+    .quick-card a { display: inline-block; color: #C8A95A; font-weight: 600; font-size: 0.9rem; }
+    @media(max-width:768px){ .quick-links{ grid-template-columns: 1fr 1fr; } }
+    @media(max-width:480px){ .quick-links{ grid-template-columns: 1fr; } }
+    .announce-section { padding: 64px 0; background: #fff; }
+    .announce-list { display: flex; flex-direction: column; gap: 0; }
+    .announce-item { display: flex; align-items: center; padding: 18px 0; border-bottom: 1px solid #eee; gap: 16px; }
+    .announce-date { flex-shrink: 0; background: #003087; color: #fff; text-align: center; padding: 8px 14px; border-radius: 8px; font-size: 0.8rem; font-weight: 700; line-height: 1.4; }
+    .announce-date span { display: block; font-size: 1.3rem; font-weight: 900; }
+    .announce-title { font-size: 0.975rem; color: #333; transition: 0.2s; flex: 1; }
+    .announce-item:hover .announce-title { color: #003087; }
+    .announce-tag { flex-shrink: 0; font-size: 0.75rem; padding: 2px 10px; border-radius: 12px; font-weight: 600; }
+    .tag-new { background: rgba(200,169,90,0.15); color: #a07d2c; }
+    .tag-hot { background: rgba(220,38,38,0.1); color: #dc2626; }
+    .announce-more { margin-top: 24px; text-align: right; }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">
+      <img src="f05e51ffd322869fc3de1025ad0e1c53.png" alt="南昌大学校徽">
+      <span>南昌大学招生网</span>
+    </a>
+    <button class="nav-toggle" aria-label="菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">首页</a></li>
+      <li><a href="about.html">学校简介</a></li>
+      <li><a href="majors.html">专业介绍</a></li>
+      <li><a href="admissions.html">招生政策</a></li>
+      <li><a href="campus.html">校园生活</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-badge">2026 年本科招生</div>
+    <h1>报考<span>南昌大学</span><br>成就精彩人生</h1>
+    <p>百年名校，双一流建设高校，传承1921年历史，培育八方英才</p>
+    <div class="hero-btns">
+      <a href="admissions.html" class="btn btn-primary">了解招生政策</a>
+      <a href="majors.html" class="btn btn-outline">浏览专业目录</a>
+    </div>
+  </div>
+</section>
+
+<!-- Stats -->
+<section class="section" style="background:#fff; padding-top:0; margin-top:-48px; position:relative; z-index:10;">
+  <div class="container">
+    <div class="stats-grid fade-in">
+      <div class="stat-card">
+        <div class="stat-number">1921</div>
+        <div class="stat-label">建校年份</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">5.5万+</div>
+        <div class="stat-label">在校学生</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">130+</div>
+        <div class="stat-label">本科专业</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">100+</div>
+        <div class="stat-label">国家级教学平台</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Quick Links -->
+<section class="section section-gray">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-label">快速入口</div>
+      <h2>了解南昌大学</h2>
+      <p>点击下方卡片，快速了解您最关心的招生信息</p>
+    </div>
+    <div class="quick-links fade-in">
+      <div class="quick-card">
+        <div class="quick-card-icon">🏛️</div>
+        <h3>学校简介</h3>
+        <p>百年历史沿革、办学特色、荣誉成就，了解南大的辉煌历程</p>
+        <a href="about.html">查看详情 →</a>
+      </div>
+      <div class="quick-card">
+        <div class="quick-card-icon">📚</div>
+        <h3>专业介绍</h3>
+        <p>130余个本科专业，覆盖理工文医艺多个学科门类</p>
+        <a href="majors.html">浏览专业 →</a>
+      </div>
+      <div class="quick-card">
+        <div class="quick-card-icon">📋</div>
+        <h3>招生政策</h3>
+        <p>录取规则、重要时间节点、奖学金政策、常见问题解答</p>
+        <a href="admissions.html">查看政策 →</a>
+      </div>
+      <div class="quick-card">
+        <div class="quick-card-icon">🎓</div>
+        <h3>校园生活</h3>
+        <p>美丽校园、丰富社团、完善设施，感受南大的青春活力</p>
+        <a href="campus.html">了解校园 →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Announcements -->
+<section class="announce-section">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-label">招生动态</div>
+      <h2>最新公告</h2>
+    </div>
+    <div class="announce-list fade-in">
+      <div class="announce-item">
+        <div class="announce-date"><span>25</span>05 / 2026</div>
+        <div class="announce-title">南昌大学2026年普通本科招生章程正式发布</div>
+        <span class="announce-tag tag-new">最新</span>
+      </div>
+      <div class="announce-item">
+        <div class="announce-date"><span>18</span>05 / 2026</div>
+        <div class="announce-title">2026年强基计划招生简章及报名通知</div>
+        <span class="announce-tag tag-hot">热门</span>
+      </div>
+      <div class="announce-item">
+        <div class="announce-date"><span>10</span>05 / 2026</div>
+        <div class="announce-title">关于2026年高校专项计划（农村和脱贫地区学生）招生说明</div>
+        <span class="announce-tag tag-new">最新</span>
+      </div>
+      <div class="announce-item">
+        <div class="announce-date"><span>02</span>05 / 2026</div>
+        <div class="announce-title">南昌大学2025年各省录取分数线公布（供2026年参考）</div>
+        <span class="announce-tag tag-hot">热门</span>
+      </div>
+      <div class="announce-item">
+        <div class="announce-date"><span>20</span>04 / 2026</div>
+        <div class="announce-title">南昌大学艺术类专业2026年招生考试公告</div>
+        <span class="announce-tag tag-new">最新</span>
+      </div>
+    </div>
+    <div class="announce-more">
+      <a href="admissions.html" class="card-link">查看全部公告 →</a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Banner -->
+<section class="section" style="background: linear-gradient(135deg,#003087 0%,#001f5e 100%); padding: 64px 0;">
+  <div class="container" style="text-align:center; color:#fff;">
+    <div class="section-label" style="color:#C8A95A;">立即行动</div>
+    <h2 style="color:#fff; font-size:2rem; margin:16px 0; font-weight:900;">准备好开启您的南大之旅了吗？</h2>
+    <p style="opacity:.85; max-width:500px; margin: 0 auto 32px; line-height:1.8;">2026年全国统一高考志愿填报即将开始，南昌大学期待与您相遇</p>
+    <a href="admissions.html" class="btn btn-primary">查看招生政策</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="f05e51ffd322869fc3de1025ad0e1c53.png" alt="校徽">
+          <div class="footer-brand-name">南昌大学<br>招生信息网</div>
+        </div>
+        <p class="footer-desc">南昌大学是教育部直属的综合性全国重点大学，国家"双一流"建设高校，"211工程"重点建设院校。</p>
+        <div class="footer-contact">
+          <div>📍 江西省南昌市红谷滩区学府大道 999 号</div>
+          <div>📞 招生热线：<a href="tel:0791-88120915">0791-88120915</a></div>
+          <div>✉️ 招生邮箱：<a href="mailto:zsb@ncu.edu.cn">zsb@ncu.edu.cn</a></div>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>招生信息</h4>
+        <ul class="footer-links">
+          <li><a href="admissions.html">招生简章</a></li>
+          <li><a href="admissions.html">录取规则</a></li>
+          <li><a href="admissions.html">奖学金政策</a></li>
+          <li><a href="admissions.html">常见问题</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>专业设置</h4>
+        <ul class="footer-links">
+          <li><a href="majors.html">理工类专业</a></li>
+          <li><a href="majors.html">文社类专业</a></li>
+          <li><a href="majors.html">医学类专业</a></li>
+          <li><a href="majors.html">艺术类专业</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>快速链接</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">学校简介</a></li>
+          <li><a href="campus.html">校园生活</a></li>
+          <li><a href="about.html">师资力量</a></li>
+          <li><a href="admissions.html">联系我们</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 南昌大学招生信息网 版权所有 &nbsp;|&nbsp; 江西省南昌市红谷滩区学府大道 999 号 &nbsp;|&nbsp; 邮编 330031</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
